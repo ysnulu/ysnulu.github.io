@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vedde — Gizlilik Politikası</title>
+<meta name="description" content="Vedde yazma defteri uygulamasının gizlilik politikası: hiçbir veri toplanmaz, her şey telefonda kalır.">
+<style>
+  :root {
+    --zemin: #fdfcfa;
+    --metin: #22201d;
+    --soluk: #6b665f;
+    --cizgi: #e2ddd5;
+    --vurgu: #6b4f3a;
+    --kutu: #f4f1ec;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --zemin: #16150f;
+      --metin: #e9e5dd;
+      --soluk: #9a938a;
+      --cizgi: #322e27;
+      --vurgu: #c9a883;
+      --kutu: #1f1d17;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 2.5rem 1.25rem 5rem;
+    background: var(--zemin);
+    color: var(--metin);
+    font: 400 17px/1.65 ui-serif, Georgia, "Times New Roman", serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  main { max-width: 40rem; margin: 0 auto; }
+  h1 {
+    font-size: 1.9rem;
+    line-height: 1.2;
+    margin: 0 0 .35rem;
+    letter-spacing: -.01em;
+  }
+  .ustbilgi {
+    color: var(--soluk);
+    font-size: .95rem;
+    margin: 0 0 2.5rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid var(--cizgi);
+  }
+  h2 {
+    font-size: 1.15rem;
+    margin: 2.6rem 0 .7rem;
+    color: var(--vurgu);
+  }
+  p { margin: 0 0 1rem; }
+  ul { margin: 0 0 1rem; padding-left: 1.3rem; }
+  li { margin-bottom: .5rem; }
+  strong { font-weight: 600; }
+  a { color: var(--vurgu); }
+  .ozet {
+    background: var(--kutu);
+    border-left: 3px solid var(--vurgu);
+    padding: 1.1rem 1.25rem;
+    margin: 0 0 1rem;
+    border-radius: 0 6px 6px 0;
+  }
+  .ozet p:last-child { margin-bottom: 0; }
+  .izin {
+    font: 500 .82rem/1 ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    background: var(--kutu);
+    border: 1px solid var(--cizgi);
+    border-radius: 4px;
+    padding: .15em .45em;
+    white-space: nowrap;
+  }
+  footer {
+    margin-top: 3.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--cizgi);
+    color: var(--soluk);
+    font-size: .9rem;
+  }
+</style>
+</head>
+<body>
+<main>
+
+  <h1>Vedde — Gizlilik Politikası</h1>
+  <p class="ustbilgi">Yürürlük tarihi: 20 Ağustos 2026 · Geliştirici: Yasin Ulu · Uygulama kimliği: com.yasinulu.vedde</p>
+
+  <div class="ozet">
+    <p><strong>Kısası:</strong> Vedde hiçbir veri toplamaz. Yazdığınız metinler, kelime sayılarınız ve
+    hedefleriniz yalnızca telefonunuzda durur. Uygulamanın internete bağlanma izni bile yoktur.</p>
+  </div>
+
+  <h2>Toplanan veri</h2>
+  <p>Yok. Vedde sizden hiçbir bilgi istemez ve hiçbir bilgi göndermez:</p>
+  <ul>
+    <li>Hesap açmanız gerekmez; ad, e-posta, telefon numarası sorulmaz.</li>
+    <li>Kullanım istatistiği, çökme raporu veya analiz aracı yoktur.</li>
+    <li>Reklam yoktur, reklam kimliği okunmaz, çerez kullanılmaz.</li>
+    <li>Konumunuza, rehberinize, fotoğraflarınıza veya diğer uygulamalarınıza erişilmez.</li>
+  </ul>
+
+  <h2>Yazdıklarınız nerede duruyor?</h2>
+  <p>Bölümleriniz, kelime sayımlarınız, günlük hedefleriniz ve zincir kayıtlarınız telefonunuzun
+  içindeki bir veritabanında saklanır. Bu veri telefonunuzdan çıkmaz. Geliştiricinin bu veriye
+  erişimi yoktur — teknik olarak mümkün değildir, çünkü veri hiçbir sunucuya gönderilmez.</p>
+
+  <h2>İnternet bağlantısı</h2>
+  <p>Vedde'nin <span class="izin">INTERNET</span> izni yoktur. Bu, uygulamanın veri gönderemeyeceği
+  ya da alamayacağı anlamına gelir; bir tercih değil, işletim sistemi düzeyinde bir kısıttır.
+  İzinleri Android'in uygulama bilgisi ekranından kendiniz doğrulayabilirsiniz.</p>
+
+  <h2>Kullanılan izinler</h2>
+  <p>Uygulama yalnızca şu üç izni ister ve her biri tek bir iş için kullanılır:</p>
+  <ul>
+    <li><span class="izin">POST_NOTIFICATIONS</span> — günlük yazma hatırlatmasını göstermek için.
+    Hatırlatma varsayılan olarak <strong>kapalıdır</strong>; yalnızca siz açarsanız izin istenir ve
+    bildirim metni telefonunuzda oluşturulur.</li>
+    <li><span class="izin">RECEIVE_BOOT_COMPLETED</span> — telefon yeniden başladığında
+    kurulmuş hatırlatmaların kaybolmaması için.</li>
+    <li><span class="izin">VIBRATE</span> — bildirim geldiğinde titreşim için.</li>
+  </ul>
+
+  <h2>Yedekleme ve dışa aktarma</h2>
+  <p>Vedde, verinizin yedeğini bir dosya olarak üretebilir; metinlerinizi düz metin (<code>.txt</code>)
+  olarak da dışa aktarabilirsiniz. Bu dosyaları uygulama hiçbir yere göndermez — yalnızca size verir.
+  Dosyayı Drive'a kaydetmek, e-postayla yollamak ya da telefonda tutmak sizin seçiminizdir.</p>
+  <p>Dosyayı bir başka uygulamaya (Drive, e-posta, mesajlaşma) aktardığınız andan itibaren
+  <strong>o hizmetin gizlilik politikası geçerli olur</strong>. Yedek dosyası yazdıklarınızın tamamını
+  içerir; nereye koyduğunuza dikkat edin.</p>
+  <p>Yedeği geri yüklerken seçtiğiniz dosya yalnızca okunur ve içeriği uygulamaya aktarılır;
+  başka dosyalarınıza bakılmaz.</p>
+
+  <h2>Verinin silinmesi</h2>
+  <p>Uygulamayı telefonunuzdan kaldırdığınızda verileriniz de silinir. Silinecek bir sunucu kaydı,
+  kapatılacak bir hesap yoktur. Uygulamayı kaldırmadan önce yedek almak isterseniz uygulama içindeki
+  yedekleme özelliğini kullanabilirsiniz.</p>
+
+  <h2>Çocuklar</h2>
+  <p>Vedde özellikle çocuklara yönelik bir uygulama değildir. Hiç kimseden veri toplamadığı için
+  çocuklardan da veri toplamaz.</p>
+
+  <h2>Bu politikada değişiklik</h2>
+  <p>Uygulamanın davranışı değişirse bu sayfa da güncellenir ve yukarıdaki yürürlük tarihi
+  yenilenir. Veri toplamaya başlanması gibi esaslı bir değişiklik olursa uygulama içinde de
+  duyurulur.</p>
+
+  <h2>İletişim</h2>
+  <p>Soru, itiraz veya hata bildirimi için:
+  <a href="mailto:ysnulu536@gmail.com">ysnulu536@gmail.com</a></p>
+
+  <footer>
+    Vedde · Yasin Ulu · Son güncelleme: 20 Ağustos 2026
+  </footer>
+
+</main>
+</body>
+</html>
